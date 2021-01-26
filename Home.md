@@ -4,7 +4,7 @@
 ## Description
 -------
 
-* This project is made using the python language to set an example for data science.
+* In this project python is used to set an example for data science.
 
 ## Document 
 ----
@@ -12,6 +12,8 @@
 
 * ###  [Data Science Project Report](https://github.com/bilal-batur/Credit-Card-Fraud-Detection/files/5875105/Data.Science.Project.Report.pdf)
 
+## Code 
+----
 
 <h4> You can download the code by clicking the link below: </h4> 
 
